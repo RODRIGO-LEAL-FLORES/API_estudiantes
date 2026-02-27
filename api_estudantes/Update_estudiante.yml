@@ -1,0 +1,23 @@
+info:
+  name: Update_estudiante
+  type: http
+  seq: 5
+
+http:
+  method: PUT
+  url: http://127.0.0.1:5000/estudiantes/22590371
+  body:
+    type: json
+    data: |
+      {
+       
+        "nombre":"api"
+
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

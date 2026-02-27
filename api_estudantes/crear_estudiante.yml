@@ -1,0 +1,26 @@
+info:
+  name: crear_estudiante
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: http://127.0.0.1:5000/estudiantes
+  body:
+    type: json
+    data: |+
+      {
+        "no_control":"123456789",
+        "nombre":"juan",
+        "ap_materno":"perez",
+        "ap_paterno":"lucas",
+        "semestre":5
+      }
+
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
